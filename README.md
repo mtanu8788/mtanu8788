@@ -6,7 +6,7 @@
 
 <!-- PROFILE PHOTO WITH BLUE BACKGROUND -->
 <div align="center">
-<img src="./tanuja-profile.webp" width="190" height="190" alt="Tanuja Mane" style="border-radius:50%; border:6px solid #60A5FA; padding:5px; background-color:#123E7A; object-fit:cover;"/>
+<img src="./tanuja-profile .webp" width="190" height="190" alt="Tanuja Mane" style="border-radius:50%; border:6px solid #60A5FA; padding:5px; background-color:#123E7A; object-fit:cover;"/>
 </div>
 
 # Tanuja Mane
