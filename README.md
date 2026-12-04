@@ -1,26 +1,27 @@
 
 <div align="center">
 
-<!-- PERSONAL PROFILE PHOTO -->
+<!-- ANIMATED BLUE OPENING BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06142E,35:123E7A,70:2878C8,100:8ABEFF&height=200&section=header&text=Welcome%20to%20My%20Profile&fontSize=35&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Code%20%7C%20Create%20%7C%20Innovate&descSize=17&descAlignY=58" width="100%"/>
 
-<img src="./tanuja-profile.webp" width="190" alt="Tanuja Mane" />
+<!-- PROFILE PHOTO WITH BLUE BACKGROUND -->
+<div align="center">
+<img src="./tanuja-profile.webp" width="190" height="190" alt="Tanuja Mane" style="border-radius:50%; border:6px solid #60A5FA; padding:5px; background-color:#123E7A; object-fit:cover;"/>
+</div>
 
 # Tanuja Mane
 
 ### Computer Engineering Student | Software Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2500&pause=900&color=6495ED&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile;Java+%7C+Full+Stack+%7C+AI%2FML;Building+Ideas+Into+Reality;Learning+and+Growing+Every+Day" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2500&pause=900&color=60A5FA&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile;Java+%7C+Full+Stack+%7C+AI%2FML;Building+Ideas+Into+Reality;Learning+and+Growing+Every+Day" />
 
-<br/>
+<!-- CUTE CODING GIF -->
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f" width="350" alt="Girl coding"/>
 
-<!-- ANIMATED GIRL CODING BANNER -->
-
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f" width="380" alt="Girl coding on a laptop"/>
-
-**Code • Create • Innovate**
+**💙 Code • Create • Innovate 💙**
 
 <a href="https://github.com/mtanu8788">
-<img src="https://img.shields.io/badge/GitHub-Profile-172B4D?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-123E7A?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="YOUR_LINKEDIN_URL">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-2867B2?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -30,19 +31,19 @@
 
 ---
 
-## About Me
+## 💙 About Me
 
 I'm Tanuja Mane, a Computer Engineering student passionate about software development, problem-solving and emerging technologies.
 
-- Pursuing B.E. in Computer Engineering.
-- Interested in Java and Backend Development.
-- Exploring Full Stack Development and AI/ML.
-- Practicing Data Structures and Algorithms.
-- Building practical applications to solve real-world problems.
+- 🎓 Pursuing B.E. in Computer Engineering.
+- 💻 Interested in Java and Backend Development.
+- 🌐 Exploring Full Stack Development and AI/ML.
+- 🧠 Practicing Data Structures and Algorithms.
+- 🚀 Building practical applications to solve real-world problems.
 
 ---
 
-##  Technical Skills
+## 💻 Technical Skills
 
 <div align="center">
 
@@ -66,9 +67,9 @@ I'm Tanuja Mane, a Computer Engineering student passionate about software develo
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### Smart Farming Application
+### 💠 Smart Farming Application
 
 AI-powered agricultural platform helping farmers make better farming decisions.
 
@@ -80,11 +81,11 @@ AI-powered agricultural platform helping farmers make better farming decisions.
 
 `React.js` `Node.js` `MongoDB` `Flask` `TensorFlow`
 
-[View Project →](https://github.com/mtanu8788/Farming)
+[🔗 View Project](https://github.com/mtanu8788/Farming)
 
 ---
 
-### Campus Connect
+### 💠 Campus Connect
 
 A student communication platform for academic discussions, departmental information and campus resources.
 
@@ -92,7 +93,7 @@ A student communication platform for academic discussions, departmental informat
 
 ---
 
-### Smart Expense Tracker
+### 💠 Smart Expense Tracker
 
 A personal expense management application with transaction tracking, filters and spending visualizations.
 
@@ -100,7 +101,7 @@ A personal expense management application with transaction tracking, filters and
 
 ---
 
-### BlindShop AI
+### 💠 BlindShop AI
 
 An AI-based shopping assistance project using computer vision and text-to-speech technology.
 
@@ -108,47 +109,47 @@ An AI-based shopping assistance project using computer vision and text-to-speech
 
 ---
 
-##  GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="90%" src="https://github-readme-stats.vercel.app/api?username=mtanu8788&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1224&title_color=8AB4FF&icon_color=6EA8FE"/>
+<img width="90%" src="https://github-readme-stats.vercel.app/api?username=mtanu8788&show_icons=true&theme=tokyonight&hide_border=true&bg_color=071A36&title_color=60A5FA&icon_color=3B82F6&text_color=DCEBFF"/>
 
 <br/><br/>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=mtanu8788&theme=tokyonight&hide_border=true&background=0B1224&ring=8AB4FF&fire=6EA8FE"/>
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=mtanu8788&theme=tokyonight&hide_border=true&background=071A36&ring=60A5FA&fire=3B82F6&currStreakLabel=60A5FA"/>
 
 <br/><br/>
 
-<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mtanu8788&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1224"/>
+<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mtanu8788&layout=compact&theme=tokyonight&hide_border=true&bg_color=071A36&title_color=60A5FA&text_color=DCEBFF"/>
 
 </div>
 
 ---
 
-##  Contribution Activity
+## 🌊 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mtanu8788&bg_color=0B1224&color=8AB4FF&line=477DCE&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mtanu8788&bg_color=071A36&color=60A5FA&line=3B82F6&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity"/>
 
 </div>
 
 ---
 
-##  Achievements & Certifications
+## 🏆 Achievements & Certifications
 
-- Lila Poonawalla Scholarship
-- AMD Corporate Employability Program
-- AWS Machine Learning and AI Certification
-- Deloitte Cyber Job Simulation
-- Full Stack Journey with Python – SkillEcted
-- SQL Developer Internship – Elevate Labs
-- Web Development Internship – Ome Sai Infotech
+- 🥇 Lila Poonawalla Scholarship
+- 💻 AMD Corporate Employability Program
+- ☁️ AWS Machine Learning and AI Certification
+- 🔐 Deloitte Cyber Job Simulation
+- 🌐 Full Stack Journey with Python – SkillEcted
+- 💾 SQL Developer Internship – Elevate Labs
+- 🚀 Web Development Internship – Ome Sai Infotech
 
 ---
 
-##  Currently Learning
+## 📚 Currently Learning
 
 <div align="center">
 
@@ -163,7 +164,7 @@ An AI-based shopping assistance project using computer vision and text-to-speech
 
 <div align="center">
 
-## Let's Connect
+## 💙 Let's Connect
 
 <a href="https://github.com/mtanu8788">
 <img src="https://img.shields.io/badge/GitHub-172B4D?style=for-the-badge&logo=github&logoColor=white"/>
@@ -175,8 +176,8 @@ An AI-based shopping assistance project using computer vision and text-to-speech
 
 <br/><br/>
 
-**Building skills today. Creating solutions for tomorrow.**
+**Building skills today. Creating solutions for tomorrow. 💙**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A36,40:2458A6,100:B0C4DE&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A36,40:2458A6,100:8ABEFF&height=130&section=footer" width="100%"/>
 
 </div>
