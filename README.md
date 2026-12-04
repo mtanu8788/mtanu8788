@@ -109,21 +109,6 @@ An AI-based shopping assistance project using computer vision and text-to-speech
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="90%" src="https://github-readme-stats.vercel.app/api?username=mtanu8788&show_icons=true&theme=tokyonight&hide_border=true&bg_color=071A36&title_color=60A5FA&icon_color=3B82F6&text_color=DCEBFF"/>
-
-<br/><br/>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=mtanu8788&theme=tokyonight&hide_border=true&background=071A36&ring=60A5FA&fire=3B82F6&currStreakLabel=60A5FA"/>
-
-<br/><br/>
-
-<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mtanu8788&layout=compact&theme=tokyonight&hide_border=true&bg_color=071A36&title_color=60A5FA&text_color=DCEBFF"/>
-
-</div>
 
 ---
 
@@ -181,6 +166,22 @@ An AI-based shopping assistance project using computer vision and text-to-speech
 </a>
 
 <br/><br/>
+
+<h2 align="center">💙 Coding Profiles & Resume</h2>
+<p align="center">
+  <i>Code • Learn • Build • Grow</i>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/tanum_15/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-2563EB?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
+  </a>
+  &nbsp;
+  <a href="https://drive.google.com/file/d/1_tJNk_iR7kOqBg1PMvG-F9F7KJi6G8Hh/view?usp=drivesdk" target="_blank">
+    <img src="https://img.shields.io/badge/My%20Resume-View%20PDF-1D4ED8?style=for-the-badge&logo=googledrive&logoColor=white" alt="My Resume"/>
+  </a>
+</p>
+<br>
 
 **Building skills today. Creating solutions for tomorrow. 💙**
 
