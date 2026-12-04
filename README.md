@@ -1,179 +1,136 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:050B1E,30:102B5C,65:2458A6,100:9BBDF4&text=TANUJA%20MANE&fontSize=65&fontColor=FFFFFF&fontAlignY=43&desc=SOFTWARE%20DEVELOPER%20%7C%20COMPUTER%20ENGINEERING&descSize=15&descAlignY=65&animation=fadeIn" width="100%"/>
+<!-- PERSONAL PROFILE PHOTO -->
+
+<img src="./tanuja-profile.webp" width="190" alt="Tanuja Mane" />
+
+# Tanuja Mane
+
+### Computer Engineering Student | Software Developer
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2500&pause=900&color=6495ED&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile;Java+%7C+Full+Stack+%7C+AI%2FML;Building+Ideas+Into+Reality;Learning+and+Growing+Every+Day" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2500&pause=900&color=8AB4FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Tanuja+Mane.;I+love+building+digital+experiences.;Java+%7C+Full+Stack+%7C+AI%2FML.;Turning+ideas+into+working+solutions." />
+<!-- ANIMATED GIRL CODING BANNER -->
 
-<br/><br/>
-
-<img src="assets/female-developer.png" width="240" alt="Female developer illustration"/>
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f" width="380" alt="Girl coding on a laptop"/>
 
 <br/>
 
-**COMPUTER ENGINEERING STUDENT**
-
-Building technology. Solving problems. Creating impact.
-
-<br/>
+**Code • Create • Innovate**
 
 <a href="https://github.com/mtanu8788">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-172B4D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LET'S%20CONNECT-647FC4?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-2867B2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-<div align="center">
+## About Me
 
-# 01 — WHO AM I?
+I'm Tanuja Mane, a Computer Engineering student passionate about software development, problem-solving and emerging technologies.
 
-### A developer with curiosity and a passion for creating.
-
-</div>
-
-I'm **Tanuja Mane**, a Computer Engineering student who enjoys transforming ideas into practical software applications.
-
-I am interested in backend development, Java programming, full-stack technologies and artificial intelligence. I believe every project is an opportunity to learn something new and become a better developer.
-
-**Currently focused on**
-
-`Java Development` · `DSA` · `Backend Engineering` · `Full Stack Development` · `AI/ML`
+- Pursuing B.E. in Computer Engineering.
+- Interested in Java and Backend Development.
+- Exploring Full Stack Development and AI/ML.
+- Practicing Data Structures and Algorithms.
+- Building practical applications to solve real-world problems.
 
 ---
 
+##  Technical Skills
+
 <div align="center">
 
-# 02 — MY TECH ARSENAL
+**PROGRAMMING**
 
-*Technologies I use to bring ideas to life.*
+<img src="https://skillicons.dev/icons?i=java,python,cpp,c,js,php&theme=dark"/>
 
-<br/>
+**FRONTEND**
 
-### PROGRAMMING
+<img src="https://skillicons.dev/icons?i=html,css,react,bootstrap&theme=dark"/>
 
-<img src="https://skillicons.dev/icons?i=java,python,cpp,c,js,php&theme=dark" />
+**BACKEND & DATABASE**
 
-### FRONTEND
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,mysql,mongodb&theme=dark"/>
 
-<img src="https://skillicons.dev/icons?i=html,css,react,bootstrap&theme=dark" />
+**TOOLS**
 
-### BACKEND & DATABASE
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask,mysql,mongodb&theme=dark" />
-
-### TOOLS & WORKFLOW
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman&theme=dark"/>
 
 </div>
 
 ---
 
-<div align="center">
+## Featured Projects
 
-# 03 — SELECTED PROJECTS
+### Smart Farming Application
 
-*Some things I've built with code and creativity.*
+AI-powered agricultural platform helping farmers make better farming decisions.
 
-</div>
-
-### 01. Smart Farming Application
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:123E75,50:2563EB,100:8AB4FF" width="100%"/>
-
-An AI-powered farming platform designed to help farmers make smarter agricultural decisions.
-
-- Intelligent crop and fertilizer recommendations.
+- Crop and fertilizer recommendations.
 - Plant disease detection using CNN.
-- Weather forecasting and multilingual support.
-- AI-powered farming chatbot.
+- Weather forecasting.
+- Multilingual interface.
+- AI-powered chatbot.
 
-**Built with**
+`React.js` `Node.js` `MongoDB` `Flask` `TensorFlow`
 
-`React.js` `Node.js` `Express` `MongoDB` `Flask` `TensorFlow`
-
-[EXPLORE PROJECT →](https://github.com/mtanu8788/Farming)
+[View Project →](https://github.com/mtanu8788/Farming)
 
 ---
 
-### 02. Campus Connect
+### Campus Connect
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:123E75,50:2563EB,100:8AB4FF" width="100%"/>
-
-A student-focused platform created to simplify access to campus information and connect students with their college community.
-
-- Academic and departmental discussions.
-- Faculty and campus information.
-- Student communication and interaction.
-
-**Built with**
+A student communication platform for academic discussions, departmental information and campus resources.
 
 `HTML` `CSS` `JavaScript` `PHP` `MySQL`
 
 ---
 
-### 03. Smart Expense Tracker
+### Smart Expense Tracker
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:123E75,50:2563EB,100:8AB4FF" width="100%"/>
-
-A personal finance application that helps users organize expenses and understand spending patterns.
-
-- Expense tracking and management.
-- Transaction filtering.
-- Visual spending analytics.
-- User authentication.
-
-**Built with**
+A personal expense management application with transaction tracking, filters and spending visualizations.
 
 `PHP` `MySQL` `Chart.js`
 
 ---
 
-### 04. BlindShop AI
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:123E75,50:2563EB,100:8AB4FF" width="100%"/>
+### BlindShop AI
 
 An AI-based shopping assistance project using computer vision and text-to-speech technology.
 
-**Built with**
-
-`Java` `Python` `Computer Vision` `Text-to-Speech`
+`Java` `Python` `Computer Vision`
 
 ---
 
+##  GitHub Statistics
+
 <div align="center">
 
-# 04 — GITHUB PERFORMANCE
-
-*My coding journey, one contribution at a time.*
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=mtanu8788&show_icons=true&hide_border=true&bg_color=0B1224&title_color=8AB4FF&text_color=C7D6EE&icon_color=6EA8FE&rank_icon=github" width="90%"/>
+<img width="90%" src="https://github-readme-stats.vercel.app/api?username=mtanu8788&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1224&title_color=8AB4FF&icon_color=6EA8FE"/>
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mtanu8788&hide_border=true&background=0B1224&ring=8AB4FF&fire=6EA8FE&currStreakLabel=8AB4FF&sideLabels=C7D6EE&dates=8496B5" width="90%"/>
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=mtanu8788&theme=tokyonight&hide_border=true&background=0B1224&ring=8AB4FF&fire=6EA8FE"/>
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mtanu8788&layout=donut&hide_border=true&bg_color=0B1224&title_color=8AB4FF&text_color=C7D6EE" width="70%"/>
+<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mtanu8788&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1224"/>
 
 </div>
 
 ---
 
-<div align="center">
+##  Contribution Activity
 
-# 05 — MY CONTRIBUTION JOURNEY
+<div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mtanu8788&bg_color=0B1224&color=8AB4FF&line=477DCE&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
@@ -181,25 +138,26 @@ An AI-based shopping assistance project using computer vision and text-to-speech
 
 ---
 
+##  Achievements & Certifications
+
+- Lila Poonawalla Scholarship
+- AMD Corporate Employability Program
+- AWS Machine Learning and AI Certification
+- Deloitte Cyber Job Simulation
+- Full Stack Journey with Python – SkillEcted
+- SQL Developer Internship – Elevate Labs
+- Web Development Internship – Ome Sai Infotech
+
+---
+
+##  Currently Learning
+
 <div align="center">
 
-# 06 — MILESTONES & ACHIEVEMENTS
-
-<br/>
-
-**LILA POONAWALLA SCHOLARSHIP**
-
-**AMD CORPORATE EMPLOYABILITY PROGRAM**
-
-**AWS — MACHINE LEARNING & AI**
-
-**DELOITTE — CYBER JOB SIMULATION**
-
-**SKILLEcTED — FULL STACK JOURNEY WITH PYTHON**
-
-**ELEVATE LABS — SQL DEVELOPER INTERNSHIP**
-
-**OME SAI INFOTECH — WEB DEVELOPMENT INTERNSHIP**
+<img src="https://img.shields.io/badge/Java-2563EB?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/DSA-1D4ED8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Backend-4169E1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 
 </div>
 
@@ -207,28 +165,20 @@ An AI-based shopping assistance project using computer vision and text-to-speech
 
 <div align="center">
 
-# 07 — LET'S CONNECT
-
-### Have an idea? Let's build something meaningful.
-
-<br/>
+## Let's Connect
 
 <a href="https://github.com/mtanu8788">
-<img src="https://img.shields.io/badge/GITHUB-0B1224?style=for-the-badge&logo=github&logoColor=8AB4FF"/>
+<img src="https://img.shields.io/badge/GitHub-172B4D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LINKEDIN-174A91?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-2867B2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-**Thanks for exploring my developer portfolio.**
+**Building skills today. Creating solutions for tomorrow.**
 
-*The journey of learning never ends.*
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:050B1E,40:123E75,75:477DCE,100:9BBDF4&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A36,40:2458A6,100:B0C4DE&height=130&section=footer" width="100%"/>
 
 </div>
