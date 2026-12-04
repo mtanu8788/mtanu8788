@@ -129,11 +129,15 @@ An AI-based shopping assistance project using computer vision and text-to-speech
 
 ## 🌊 Contribution Activity
 
+
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mtanu8788&bg_color=071A36&color=60A5FA&line=3B82F6&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity"/>
+<h2>Contribution Activity</h2>
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mtanu8788&bg_color=0B1224&color=8AB4FF&line=477DCE&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Tanuja's GitHub Contribution Activity"/>
 
 </div>
+
 
 ---
 
